@@ -1,0 +1,7 @@
+google-auth
+google-auth-oauthlib
+mmgoogle-auth-httplib2
+google-api-python-client
+chromadb            # or faiss-cpu if you prefer faiss
+sentence-transformers
+uvicorn             # optional if you want ASGI
